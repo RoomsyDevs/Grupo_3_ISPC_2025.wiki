@@ -15,3 +15,8 @@ Luego de intercambiar ideas con el grupo, configuré el tablero Kanban con las c
 No tengo bloqueos por ahora y me estoy familiarizando con la plataforma para apoyar al equipo en lo que sea necesario.
 
 ---
+
+## Daily Stand-up
+
+### Ignacio - 30/05/2025
+Estas semanas cree la organización, cree el repositorio, a partir de la rama develop, cree mi branch personal **feature/ignacio-bentivoglio**. Sume mi presentación al readme, contribuyendo con la descripción de la idea luego de una reunión con el grupo, asignándome issues a través del tablero kanban, por ahora no tuve ningún problema.
